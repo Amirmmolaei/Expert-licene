@@ -1,0 +1,2 @@
+# AccountLogin | LicenseKey | ExpiryDate | Status
+5060468303|*|2027.01.30|ACTIVE
